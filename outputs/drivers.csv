@@ -1,0 +1,20 @@
+field,importance,label
+nr.employed,0.0519,Number employed (economy)
+emp.var.rate,0.0264,Employment trend
+cons.price.idx,0.0129,Consumer prices
+month,0.0127,Month of the call
+euribor3m,0.0125,Interest rate (Euribor)
+contact,0.0123,Mobile or landline
+cons.conf.idx,0.0112,Consumer confidence
+campaign,0.0046,Calls so far this campaign
+poutcome,0.0039,Result of the previous campaign
+day_of_week,0.0026,Day of the week
+age,0.0012,Age
+default,0.0012,Has a loan in default
+education,0.0007,Education
+contacted_before,0.0007,Contacted in a previous campaign
+marital,0.0006,Marital status
+housing,0.0005,Has a mortgage
+previous,0.0001,Number of earlier contacts
+job,-0.0002,Job
+loan,-0.0002,Has a personal loan

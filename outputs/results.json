@@ -1,0 +1,44 @@
+{
+  "calls": 41188,
+  "sales": 4640,
+  "base_rate_pct": 11.265417111780131,
+  "train_calls": 32950,
+  "test_calls": 8238,
+  "later_period_train_rate_pct": 6.373292867981791,
+  "later_period_test_rate_pct": 30.83272638990046,
+  "models": {
+    "Logistic regression": {
+      "auc_test": 0.7930331324590781,
+      "auc_cv_train": 0.7897900761715544,
+      "auc_later_period": 0.7484013937754096,
+      "lift_top10": 4.2554323945430195,
+      "lift_top20": 3.1457879979912953
+    },
+    "Gradient boosting": {
+      "auc_test": 0.8056655826925798,
+      "auc_cv_train": 0.8017328736899959,
+      "auc_later_period": 0.6020317945514796,
+      "lift_top10": 4.557083298459994,
+      "lift_top20": 3.215814100686307
+    }
+  },
+  "chosen_model": "Gradient boosting",
+  "top20_pct_sales": 64.33189655172413,
+  "top40_pct_sales": 78.55603448275862,
+  "best_cutoff_pct": 33.0,
+  "best_profit": 61648.0,
+  "best_calls": 2719,
+  "best_sales": 695,
+  "everyone_profit": 45456.0,
+  "everyone_sales": 928,
+  "cost_per_call": 8.0,
+  "value_per_sale": 120.0,
+  "conversion_rates_pct": {
+    "previous_success": 65.1128914785142,
+    "never_contacted": 8.83221325534966,
+    "mobile": 14.737607099143208,
+    "landline": 5.231321457059293,
+    "first_call": 13.037070626913048,
+    "fifth_plus_call": 6.139646869983949
+  }
+}
